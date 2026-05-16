@@ -99,7 +99,10 @@ server {
 ```
 
 Enable the site and reload Nginx:
-
+```
+sudo chmod o+x /home/ubuntu
+sudo chmod -R 755 /home/ubuntu/CC_Blog_application
+```
 ```bash
 sudo ln -s /etc/nginx/sites-available/taskflow /etc/nginx/sites-enabled/taskflow
 sudo nginx -t
